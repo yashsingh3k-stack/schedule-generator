@@ -1,4 +1,4 @@
-# 🗓️ EduChrono - Smart Timetable Management System
+# 🗓️Smart Timetable Management System
 
 **EduChrono** is a comprehensive full-stack web application designed to streamline the process of timetable generation and management for educational institutions. It provides a robust platform for HODs, Faculty, and Students to manage academic schedules, faculty loads, and room allocations efficiently.
 
